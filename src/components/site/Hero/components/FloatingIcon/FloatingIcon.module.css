@@ -1,0 +1,12 @@
+.floating-icon {
+  position: absolute;
+  width: 62px;
+  height: 62px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  color: white;
+  z-index: 3;
+  box-shadow: 0 12px 25px #5134b53a;
+  animation: float 4s ease-in-out infinite;
+}

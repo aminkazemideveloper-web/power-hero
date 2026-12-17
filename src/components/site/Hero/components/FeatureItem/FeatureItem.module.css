@@ -1,0 +1,115 @@
+.feature-item {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  inline-size: 20rem;
+
+  aspect-ratio: 4/3;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 2rem;
+  border-radius: 26px;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(139, 92, 246, 0.22),
+      transparent 65%
+    ),
+    linear-gradient(145deg, #211b3b 0%, #17152b 55%, #111326 100%);
+  border: 1px solid rgba(183, 156, 255, 0.2);
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.12),
+    inset 0 -15px 35px rgba(0, 0, 0, 0.15),
+    0 15px 40px rgba(13, 10, 35, 0.35);
+
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.feature-item::after {
+  content: "";
+  position: absolute;
+  inset: auto -20% -65%;
+  border-radius: 50%;
+  height: 85%;
+  background: rgba(139, 92, 246, 0.2);
+  filter: blur(50px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.feature-item:hover {
+  transform: translateY(-7px);
+
+  border-color: rgba(192, 166, 255, 0.55);
+
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.16),
+    0 20px 50px rgba(91, 52, 180, 0.25),
+    0 0 25px rgba(139, 92, 246, 0.12);
+}
+
+.feature-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  margin-block: 1rem;
+  border-radius: 17px;
+  color: white;
+  box-shadow: 0 8px 18px #5940aa25;
+}
+
+.feature-icon.instagram {
+  background: linear-gradient(135deg, #ffb13b, #f42d9d, #7739ef);
+}
+
+.feature-icon.telegram {
+  background: linear-gradient(135deg, #3ce1ed, #1689e9);
+}
+
+.feature-icon.chat {
+  background: linear-gradient(135deg, #9e5aff, #4930ec);
+}
+
+.feature-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.feature-content h3 {
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 7px;
+  white-space: nowrap;
+}
+
+.feature-content p {
+  font-size: 11px;
+  max-width: 20ch;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.8;
+}
+
+.feature-arrow {
+  flex-shrink: 0;
+  color: white;
+  transition: 0.3s;
+}
+
+.feature-item:hover .feature-arrow {
+  transform: translateX(-5px);
+}

@@ -1,0 +1,158 @@
+.hero-visual {
+  isolation: isolate;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+}
+
+.visual-glow {
+  position: absolute;
+  width: 75%;
+  aspect-ratio: 1;
+  border-radius: 999rem;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--color-info) 80%, transparent),
+    color-mix(in srgb, var(--color-info) 60%, transparent),
+    transparent 75%
+  );
+  filter: blur(50px);
+  z-index: -1;
+}
+
+.orbit {
+  position: absolute;
+  width: 90%;
+  height: 32%;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+.orbit-one {
+  border-top-color: color-mix(in srgb, var(--color-primary) 20%, transparent);
+  border-bottom-color: color-mix(in srgb, var(--color-info) 30%, transparent);
+  box-shadow: 0 5px 15px #8654ff25;
+}
+
+.orbit-two {
+  width: 75%;
+  height: 43%;
+  border-top-color: color-mix(in srgb, var(--color-info) 60%, transparent);
+  transform: rotate(25deg);
+  opacity: 0.7;
+}
+
+.floating-icon {
+  position: absolute;
+  width: 62px;
+  height: 62px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  color: white;
+  z-index: 3;
+  box-shadow: 0 2px 20px var(--color-text-sub);
+  animation: float 4s ease-in-out infinite;
+}
+
+.telegram-float {
+  top: 13%;
+  right: 12%;
+  background: linear-gradient(140deg, #39d9ff, #1470f5);
+  transform: rotate(-8deg);
+}
+.telegram-icon {
+  background: linear-gradient(140deg, #39d9ff, #1470f5);
+  transform: rotate(-8deg);
+}
+
+.instagram-float {
+  top: 38%;
+  left: 3%;
+  background: linear-gradient(140deg, #ffae33, #fa268c, #8737ed);
+  transform: rotate(10deg);
+  animation-delay: 0.6s;
+}
+
+.chat-float {
+  bottom: 15%;
+  right: 13%;
+  background: linear-gradient(140deg, #a84bff, #4a2af5);
+  animation-delay: 1s;
+}
+
+.chart-float {
+  bottom: 20%;
+  left: 12%;
+  background: linear-gradient(140deg, #45d5e8, #3073f5);
+  animation-delay: 0.3s;
+}
+
+.floating-message {
+  position: absolute;
+  top: 10%;
+  left: 2%;
+  padding: 13px 16px;
+  border-radius: 15px;
+  background: #ffffffd9;
+  backdrop-filter: blur(15px);
+  color: var(--color-secondary);
+  box-shadow: 0 10px 25px
+    color-mix(in srgb, var(--color-secondary) 20%, transparent);
+  font-size: 11px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 4;
+}
+
+.message-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--color-success);
+  border-radius: 999rem;
+}
+
+.sparkle {
+  position: absolute;
+  color: color-mix(in srgb, var(--color-primary) 40%, transparent);
+  animation: sparkle 2s infinite alternate;
+}
+
+.sparkle-one {
+  top: 18%;
+  left: 58%;
+}
+.sparkle-two {
+  bottom: 20%;
+  right: 10%;
+  width: 23px;
+}
+
+@keyframes sparkle {
+  from {
+    opacity: 0.4;
+    scale: 0.8;
+  }
+  to {
+    opacity: 1;
+    scale: 1.2;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -12px;
+  }
+}

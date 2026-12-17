@@ -1,0 +1,57 @@
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 28px;
+
+  inline-size: 100%;
+}
+
+.btn-primary {
+  color: white;
+  border: none;
+  min-inline-size: 200px;
+  background: linear-gradient(
+    110deg,
+    var(--color-amber-500),
+    var(--color-amber-700)
+  );
+  box-shadow: 0 5px 15px
+    color-mix(in srgb, var(--color-amber-400) 20%, black 30%);
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px
+    color-mix(in srgb, var(--color-amber-500) 60%, black 30%);
+}
+
+.btn-secondary {
+  flex: 1;
+  color: var(--color-text);
+  background: color-mix(in srgb, var(--color-primary) 5%, white 60%);
+  border: 2px solid color-mix(in srgb, var(--color-primary) 10%, black 10%);
+}
+
+.btn-secondary:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.hero-note {
+  padding-inline-start: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--color-text-sub);
+  font-size: 12px;
+}
+
+.online-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-success);
+  box-shadow: 0 0 10px var(--color-success);
+}

@@ -1,0 +1,69 @@
+.hero-written {
+  display: grid;
+}
+
+.hero-written h1 {
+  font-size: var(--text-xl);
+  font-weight: 900;
+  line-height: 1.55;
+  letter-spacing: -1.5px;
+  color: var(--color-amber-500);
+}
+
+.hero-written h1 span {
+  color: white;
+}
+
+.hero-written > p {
+  max-width: 570px;
+  color: var(--color-blue-50);
+  font-size: var(--text-xs);
+  line-height: 2.1;
+  margin-top: 15px;
+  max-inline-size: 50ch;
+}
+
+.text-wrap {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.text-item {
+  grid-area: 1/1;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-inline: 1rem;
+  transform: translateY(100%);
+  animation: transformFeature 9s linear infinite;
+}
+
+@keyframes transformFeature {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  5% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  28% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  33.33% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+}

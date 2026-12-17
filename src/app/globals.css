@@ -52,7 +52,12 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  background-color: var(--color-info);
+  background: radial-gradient(
+    circle at 50% 50%,
+    color-mix(in srgb, var(--color-info) 90%, transparent),
+    color-mix(in srgb, var(--color-primary) 60%, black 80%)
+  );
+  border-radius: 999rem;
 }
 
 button,

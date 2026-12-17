@@ -6,8 +6,6 @@
   margin-inline: auto;
   min-height: calc(100vh);
   margin-block-start: 4rem;
-  background-color: var(--color-info);
-  /* border-radius: 0 0 5rem 5rem; */
 }
 
 .hero-content {
